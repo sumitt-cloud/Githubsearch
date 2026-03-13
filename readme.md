@@ -1,0 +1,1 @@
+# this is my second project on git . from this we can search/find anyone's github account/profile by entering their profile name. it shows details like repo,followers,following,avatar_url
